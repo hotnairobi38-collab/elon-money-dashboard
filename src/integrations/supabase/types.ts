@@ -21,6 +21,7 @@ export type Database = {
           total: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id: string
@@ -45,6 +46,7 @@ export type Database = {
           tx_hash: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -73,10 +75,11 @@ export type Database = {
           delivery_details: string | null
           id: string
           price: number
-          proxy: Json
+          proxy: NonNullable<Json>
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           checkout_id?: string | null
           created_at?: string
@@ -84,7 +87,7 @@ export type Database = {
           delivery_details?: string | null
           id?: string
           price: number
-          proxy: Json
+          proxy: NonNullable<Json>
           status?: string
           user_id: string
         }
@@ -95,7 +98,7 @@ export type Database = {
           delivery_details?: string | null
           id?: string
           price?: number
-          proxy?: Json
+          proxy?: NonNullable<Json>
           status?: string
           user_id?: string
         }
@@ -116,6 +119,7 @@ export type Database = {
           id: string
           username: string
         }
+        ComputedFields: never
         Insert: {
           balance?: number
           created_at?: string
@@ -135,6 +139,7 @@ export type Database = {
           id: string
           official_domain: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           official_domain: string
@@ -151,6 +156,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -170,6 +176,7 @@ export type Database = {
           currency: string
           min_usd: number
         }
+        ComputedFields: never
         Insert: {
           address?: string
           confirmations?: number
