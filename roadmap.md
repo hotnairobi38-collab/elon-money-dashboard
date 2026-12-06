@@ -1,4 +1,7 @@
 # Shop updates
+- [ ] Refresh the visual system across sign-in, customer pages, shop and Admin while preserving current checkout behavior
+- [ ] Add Admin-managed Telegram contact/channel links and additional official domains; show configured links to customers
+- [ ] Verify the visual changes and the admin settings workflow
 - [ ] Connect a resale-capable provider for the same IP throughout 24 hours: blocked on verified daily reseller terms and provider account authorization; DataImpulse rotating/mobile rejected for this requirement
 - [ ] Replace sample inventory and wire paid provisioning after provider access is verified; preserve manual deposit approval
 - [ ] Admin-entered delivery details and customer readback
