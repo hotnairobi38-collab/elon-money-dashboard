@@ -136,17 +136,26 @@ export type Database = {
       }
       site_settings: {
         Row: {
+          additional_domains: string[]
           id: string
           official_domain: string
+          telegram_channel_url: string
+          telegram_url: string
         }
         ComputedFields: never
         Insert: {
+          additional_domains?: string[]
           id?: string
           official_domain: string
+          telegram_channel_url?: string
+          telegram_url?: string
         }
         Update: {
+          additional_domains?: string[]
           id?: string
           official_domain?: string
+          telegram_channel_url?: string
+          telegram_url?: string
         }
         Relationships: []
       }

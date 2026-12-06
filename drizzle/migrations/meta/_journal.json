@@ -36,6 +36,13 @@
       "when": 1794110985821,
       "tag": "0004_manual_order_delivery",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796540988560,
+      "tag": "0005_add_public_telegram_and_domain_links",
+      "breakpoints": true
     }
   ]
 }
