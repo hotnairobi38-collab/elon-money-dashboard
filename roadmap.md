@@ -1,4 +1,5 @@
 # Shop updates
+- [ ] Customer support tickets with private customer threads, Admin replies, and status controls
 - [ ] Refresh the visual system across sign-in, customer pages, shop and Admin while preserving current checkout behavior
 - [ ] Add Admin-managed Telegram contact/channel links and additional official domains; show configured links to customers
 - [ ] Verify the visual changes and the admin settings workflow
