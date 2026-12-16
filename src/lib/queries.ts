@@ -41,6 +41,15 @@ export const ordersQuery = queryOptions({
   },
 });
 
+export const adminOrderCustomersQuery = queryOptions({
+  queryKey: ["admin-order-customers"],
+  queryFn: async () => {
+    const { data, error } = await supabase.from("profiles").select("id, username").order("username");
+    if (error) throw error;
+    return data;
+  },
+});
+
 export const walletsQuery = queryOptions({
   queryKey: ["wallets"],
   queryFn: async () => {
