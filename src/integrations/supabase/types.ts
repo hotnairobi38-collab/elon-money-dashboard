@@ -40,6 +40,7 @@ export type Database = {
         Row: {
           amount: number
           created_at: string
+          credited_amount: number | null
           currency: string
           id: string
           status: string
@@ -50,6 +51,7 @@ export type Database = {
         Insert: {
           amount: number
           created_at?: string
+          credited_amount?: number | null
           currency: string
           id?: string
           status?: string
@@ -59,6 +61,7 @@ export type Database = {
         Update: {
           amount?: number
           created_at?: string
+          credited_amount?: number | null
           currency?: string
           id?: string
           status?: string
@@ -285,6 +288,10 @@ export type Database = {
       place_order: { Args: { _price: number; _proxy: Json }; Returns: string }
       review_deposit: {
         Args: { _approve: boolean; _id: string }
+        Returns: undefined
+      }
+      review_deposit_with_credit: {
+        Args: { _approve: boolean; _credit_amount: number; _id: string }
         Returns: undefined
       }
       review_order: {

@@ -50,6 +50,13 @@
       "when": 1797054286111,
       "tag": "0006_support_tickets",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1797474491673,
+      "tag": "0007_admin_deposit_credit_amount",
+      "breakpoints": true
     }
   ]
 }
